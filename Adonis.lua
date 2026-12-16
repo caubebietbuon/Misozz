@@ -9,6 +9,7 @@ local routes = {
         [126509999114328] = hub .. "Adonis-99N.lua",
         [134649509355224] = hub .. "Adonis-SFA.lua",
         [128516664027669] = hub .. "Adonis-TEIS.lua",
+        [127888232241302] = hub .. "Adonis-APL.lua",
     },
 }
 
